@@ -74,6 +74,6 @@ Turn raw HR data into a clean, interactive dashboard that helps answer:
 - Rebuild the dashboard in Power BI
 
 ## 👤 Author
-**
+*Gopika-Krishnan20* [GitHub](https://github.com/Gopika-Krishnan20)
 
 *This was my first Excel project. Feedback is welcome!*
