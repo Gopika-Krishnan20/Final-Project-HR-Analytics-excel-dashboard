@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that analyses HR data for **12,000 employees** across five departments, covering headcount, salary, bonus, performance, overtime, gender mix and education.
 
-![Dashboard preview]()
+![Dashboard preview](https://github.com/Gopika-Krishnan20/Final-Project-HR-Analytics-excel-dashboard/blob/main/Screenshot%202026-12-17%20165120.png)
 
 ## 🎯 Objective
 Turn raw HR data into a clean, interactive dashboard that helps answer:
